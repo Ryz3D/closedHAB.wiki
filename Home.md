@@ -9,7 +9,7 @@ The file structure should look like this by default:
 - [[docker-compose.yml]]
 - setup
   - [[addon_setup]]
-    - [[setup*.yml]]
+    - [[setup*.yaml]]
   - [[addons]]
     - [[*.js]]
 
