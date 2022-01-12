@@ -82,19 +82,19 @@ You may have also noticed that the individual converters are preceded by ``-`` m
 Default converters are:
 
 | ID | Description |
- ----|-------------
+|----|-------------|
 | combine | Combines multiple variables and texts into one string |
 | index | Returns element of given index from input array |
 | json | (Parses object) and returns object at given path |
 | log | Logs and returns input |
-| parseBool^ | Parses boolean or "true"/"false" string to 0-1 |
+| parseBool* | Parses boolean or "true"/"false" string to 0-1 |
 | parseFloat | Parses string to float |
-| parseSwitch^ | Parses "ON"/"OFF" string to 0-1|
+| parseSwitch* | Parses "ON"/"OFF" string to 0-1|
 | round | Rounds value to precision (default 0) |
 | scale | Multiplies by factor and/or divides by quotient |
 | split | Splits string by seperator ``sep``, optionally runs "mapper" converters over every entry, returns array |
 
-^ = supports ``back: true`` option to reverse functionality
+\* = supports ``back: true`` option to reverse functionality
 
 If these are not enough, try [[Writing your own converter]].
 
@@ -135,6 +135,8 @@ addons:
             setup:
               factor: 255
 ```
+
+Now you can easily disable a room (by giving it the file extension .NOyaml for example) and have your settings nicely organised.
 
 The setup files will be combined by closedHAB, arrays and objects with the same path will be (recursively) extended, for example:
 ```yml
