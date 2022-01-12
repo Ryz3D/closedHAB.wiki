@@ -1,4 +1,4 @@
-Welcome to the closedHAB Wiki!
+### Welcome to the closedHAB Wiki!
 
 ### The official competitor of the [openHAB Wiki](https://github.com/openhab/openhab-distro/wiki)!
 
