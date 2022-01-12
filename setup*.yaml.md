@@ -166,4 +166,4 @@ a:
 
 Don't split arrays if order matters across multiple files, as there is no guarantee which of the two arrays will be the first (so ``[three, one, two]`` would also be possible for ``field1``).
 
-If two values are given for one path you will get either value, so also don't do this, you should see a warning if this happens:.
+If two values are given for one path you will get either value, so also don't do this, you should see a warning if this happens.
