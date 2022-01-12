@@ -1,6 +1,6 @@
 ## Running on the host system
 
-If you want to simply run closedHAB, you can simply clone this repository, install all neccessary packages using ``npm i`` and start it using ``npm start``.
+If you want to just run closedHAB, you can simply clone this repository, install all neccessary packages using ``npm i`` and start it using ``npm start``.
 
 ## Running in a Docker Container
 
