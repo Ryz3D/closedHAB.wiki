@@ -2,6 +2,8 @@
 
 ### Setup
 
+You can override these in the register setup too.
+
 | ID | Default | Description |
 |----|---------|-------------|
 | server | "" | URL to Z-Way server |
