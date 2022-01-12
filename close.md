@@ -35,12 +35,12 @@ The converters work as described [here](https://github.com/Ryz3D/closedHAB/wiki/
 The layouts for the frontend are located in ``setup/addons/close/layouts`` and also .yaml files. Their structure looks like this:
 ```yml
 grid:
-  -  # this is a row
-    -  # this is a column
-      - type: toggle
+  -  # This is a row
+    -  # This is a column
+      - type: toggle # Each control has its own row
         text: Kitchen
         var: kitchen_lamp_switch
-    -  # this is another column
+    -  # This is another column
       - type: button
         text: icon-up arrow-
         var: shutter_pos
