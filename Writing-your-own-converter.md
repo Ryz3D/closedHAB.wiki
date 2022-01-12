@@ -1,8 +1,8 @@
 First, check out how to [[Output]].
 
-Converters have the task of converting some value into another format, thus they only need to define and export one function:
-
 Take a look at [the converter template](https://github.com/Ryz3D/closedHAB/blob/master/setup/addons/template_conv.js).
+
+Converters have the task of converting some value into another format, thus they only need to define and export one function:
 
 ```js
 convert(value, context) => any
