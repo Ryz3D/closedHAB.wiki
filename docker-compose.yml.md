@@ -4,7 +4,7 @@ If you want to just run closedHAB, you can simply clone this repository, install
 
 ## Running in a Docker Container
 
-I highly suggest using [Docker](https://www.docker.com/) though, as it creates a safe environment in which closedHAB can run (or crash) and you can keep your main filesystem nicely organised. All you need is your setup folder and the **docker-compose.yml**, which looks like this:
+I highly suggest using [Docker](https://www.docker.com/) though, as it creates a safe environment in which closedHAB can run (or crash) and you can keep your main filesystem nicely organised. All you need is your setup folder and the _docker-compose.yml_, which looks like this:
 
 ```yml
 version: "2.2"
