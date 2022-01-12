@@ -17,7 +17,7 @@ You can override these in the register setup too.
 | get | true | Perform regular get requests |
 | set | true | Send value to API |
 | floatCheck | true | Ignore values from get that are not a number |
-| class | "Basic" | Z-Way Class (see chapter 7 of [this](https://www.generationrobots.com/media/Domotique/Z-Way-developers-documentation.pdf)) |
+| class | "Basic" | Z-Way Class (see page 65 of [this](https://www.generationrobots.com/media/Domotique/Z-Way-developers-documentation.pdf)) |
 | readFunc | "Get()" | Z-Way function to call for get request |
 | getFunc | "data.level.value" | Z-Way path for reading value after get request |
 | setFunc | "Set({})" | Z-Way function to call for set request |
