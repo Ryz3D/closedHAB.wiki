@@ -24,7 +24,7 @@ This is enough information to pull the [Docker Image](https://hub.docker.com/r/m
 docker-compose up -d
 ```
 
-Now you should be able to start writing your [[setup*.yml]] files.
+Now you should be able to start writing your [[setup*.yaml]] files.
 
 However, for some more information on the Docker setup, see below.
 
