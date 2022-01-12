@@ -1,3 +1,5 @@
+## Homekit Bridge addon
+
 ### Setup
 
 | ID | Default | Description |
