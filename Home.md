@@ -4,7 +4,7 @@
 
 ## Installation
 
-You can run closedHAB easily on Docker by using [the Docker Image](https://hub.docker.com/repository/docker/mircoheitmann/closedhab).
+You can run closedHAB easily on Docker by using the [Docker Image](https://hub.docker.com/repository/docker/mircoheitmann/closedhab).
 The file structure should look like this by default:
 - [[docker-compose.yml]]
 - setup
