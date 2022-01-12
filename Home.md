@@ -8,9 +8,9 @@ You can run closedHAB easily on Docker by using the [Docker Image](https://hub.d
 The file structure should look like this by default:
 - [[docker-compose.yml]]
 - setup
-  - [[addon_setup]]
+  - addon_setup
     - [[setup*.yaml]]
-  - [[addons]]
+  - addons
     - [[*.js]]
 
 Click on any of the above to find out how to use these files in order to set up and extend closedHAB.
