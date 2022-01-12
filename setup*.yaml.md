@@ -22,10 +22,9 @@ addons:
 
 ## Addons
 
-Providing a ``zway`` tag inside of ``addons`` tells closedHAB to import ``setup/addons/zway.js`` and load it with the given data.
+Providing a ``zway`` tag inside of ``addons`` tells closedHAB to import ``setup/addons/zway.js`` and load it with the given data. Everything inside ``setup`` is simply passed to the addon, which handles the processing of this data.
 
-Everything inside ``setup`` is simply passed to the addon, which handles the processing of this data, there is a documentation for these addons:
-
+The available default addons are:
 * [[close]]
 * [[homekit]]
 * [[rest]]
@@ -79,7 +78,7 @@ The setup should be self-explanatory (it is specific to the converter though) an
 
 You may have also noticed that the individual converters are preceded by ``-`` making them lists. You can add as many converters as you need and they will always be executed top to bottom (also the case for backwardConverters, the first entry in the list will always be the first to execute).
 
-Default converters are:
+The default converters are:
 
 | ID | Description |
 |----|-------------|
