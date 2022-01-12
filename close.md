@@ -60,3 +60,5 @@ The following control types are available:
 * **slider** (Try ``vertical: true``, ``color: hue``, ``color: "#f00"``, ``rating: true`` and ``hideLabel: true``)
 * **text** (Can have ``var`` too)
 * **toggle**
+
+Most controls also accept a ``header`` option to show a text about what they control.
