@@ -114,7 +114,7 @@ addons:
 ```
 
 my_room.yaml
-```
+```yml
 addons:
   zway:
     register:
