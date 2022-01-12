@@ -30,6 +30,8 @@ However, for some more information on the Docker setup, see below.
 
 ## Notes and settings for running on Docker
 
+### image
+
 If you want the very newest version, change
 
 ```yml
@@ -42,11 +44,15 @@ to
 image: "mircoheitmann/closedhab:nightly"
 ```
 
+### restart
+
 If you don't want to start the container manually, remove
 
 ```yml
 restart: always
 ```
+
+### network_mode
 
 If you don't use the Homekit addon, I'd recommend to remove
 
@@ -64,6 +70,8 @@ ports:
 But you will need to manually choose which ports closedHAB needs. 8087 is the default port for the close web app and REST API.
 
 I have not been able to get Homekit to run with manually set ports, but it would be nicer for the architecture of the container.
+
+### volumes
 
 If you want to change where the setup folder is located, edit the left side of the volume mount:
 
