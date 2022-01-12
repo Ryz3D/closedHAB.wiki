@@ -12,7 +12,7 @@
 
 ### Publish
 
-This object includes all Homekit Accessories that are added. You can give the Accessory a unique ID and name like this:
+This object includes all Homekit Accessories that are published. You can give the Accessory a unique ID and name like this:
 ```yml
 addons:
   homekit:
@@ -50,8 +50,8 @@ addons:
           name: "Rollershutter"
           services:
             WindowCovering:
-                TargetPosition:
-                  id: shutter_pos
-                CurrentPosition:
-                  id: shutter_pos
+              TargetPosition:
+                id: shutter_pos
+              CurrentPosition:
+                id: shutter_pos
 ```
